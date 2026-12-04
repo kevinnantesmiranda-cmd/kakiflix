@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Kakflix — filmes e séries para assistir quando quiser.">
+  <title>Kakflix — Início</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <div class="profile-screen" id="profileScreen">
+    <a class="brand profile-brand" href="index.html">KAK<span>FLIX</span></a>
+    <div class="profile-content">
+      <h1>Quem está assistindo?</h1>
+      <div class="profiles">
+        <button class="profile-choice" data-profile="Kervens"><img src="img/avatar.png" alt=""><span>Kervens</span></button>
+        <button class="profile-choice" data-profile="Turma"><img src="img/avatar-azul.png" alt=""><span>Turma</span></button>
+        <button class="profile-choice" data-profile="Convidado"><img src="img/avatar-amarelo.png" alt=""><span>Convidado</span></button>
+        <button class="profile-choice" data-profile="Infantil"><img src="img/avatar-vermelho.png" alt=""><span>Infantil</span></button>
+      </div>
+      <button class="manage-profiles" id="manageProfiles">Gerenciar perfis</button>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="header-left">
+      <a class="brand" href="index.html">KAK<span>FLIX</span></a>
+      <nav class="nav">
+        <a class="active" href="#inicio">Início</a>
+        <a href="#series">Séries</a>
+        <a href="#filmes">Filmes</a>
+        <a href="#em-alta">Em alta</a>
+        <a href="#minha-lista">Minha lista</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <label class="search-box" aria-label="Buscar títulos">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="Buscar filmes e séries...">
+      </label>
+      <button class="icon-button" title="Notificações" aria-label="Notificações">♧</button>
+      <div class="profile-menu-wrap">
+        <button class="profile-mini" id="profileToggle"><img class="current-avatar" src="img/avatar.png" alt="Perfil"><span id="currentProfile">Kervens</span><span>⌄</span></button>
+        <div class="profile-dropdown" id="profileDropdown">
+          <button id="switchProfile">⇄ Trocar perfil</button>
+          <a href="#minha-lista">▣ Minha lista</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" id="hero">
+      <img class="hero-image" src="img/fundos/stranger-things.jpg" alt="">
+      <div class="hero-vignette"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="k-mark">K</span> SÉRIE ORIGINAL KAKFLIX</div>
+        <h1>STRANGER<br>THINGS</h1>
+        <div class="hero-meta"><span class="top10">TOP 10</span><strong>Em alta hoje</strong><span>2016</span><span class="age">16</span><span>Ficção científica</span></div>
+        <p>O desaparecimento de um garoto revela experimentos secretos, forças sobrenaturais e uma garota com poderes extraordinários.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="detalhe.html?filme=stranger-things">▶ Assistir</a>
+          <a class="btn btn-muted" href="detalhe.html?filme=stranger-things">ⓘ Mais informações</a>
+        </div>
+      </div>
+      <div class="hero-side"><span class="age">16</span></div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="search-results-heading" id="searchHeading" hidden><h2>Resultados da busca</h2><button id="clearSearch">Limpar busca ×</button></div>
+      <div id="searchResults" class="movie-row" hidden></div>
+
+      <section class="shelf" id="em-alta">
+        <div class="shelf-heading"><h2>Em alta agora</h2><a href="#catalog">Explorar tudo ›</a></div>
+        <div class="movie-row" id="trendingRow"></div>
+      </section>
+      <section class="shelf" id="series">
+        <div class="shelf-heading"><h2>Séries para maratonar</h2><a href="#series">Ver tudo ›</a></div>
+        <div class="movie-row" id="seriesRow"></div>
+      </section>
+      <section class="shelf" id="filmes">
+        <div class="shelf-heading"><h2>Filmes que você precisa ver</h2><a href="#filmes">Ver tudo ›</a></div>
+        <div class="movie-row" id="moviesRow"></div>
+      </section>
+      <section class="shelf" id="minha-lista">
+        <div class="shelf-heading"><h2>Minha lista</h2><span class="subheading">Seus títulos salvos aparecem aqui</span></div>
+        <div class="movie-row" id="myListRow"></div>
+        <p class="empty-list" id="emptyList">Sua lista ainda está vazia. Use o botão + nos títulos para guardar seus favoritos.</p>
+      </section>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio">KAK<span>FLIX</span></a><p>Seu próximo play começa aqui.</p><small>© 2026 Kakflix. Projeto demonstrativo para fins educacionais.</small></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

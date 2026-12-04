@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Kakflix — Detalhes</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="detail-body">
+  <header class="header detail-header">
+    <div class="header-left"><a class="brand" href="index.html">KAK<span>FLIX</span></a><nav class="nav"><a href="index.html">Início</a><a href="index.html#series">Séries</a><a href="index.html#filmes">Filmes</a></nav></div>
+    <a class="back-link" href="index.html">← Voltar ao catálogo</a>
+  </header>
+  <main id="detailPage" class="detail-page">
+    <div class="detail-backdrop" id="detailBackdrop"></div>
+    <div class="detail-shade"></div>
+    <section class="detail-content">
+      <div class="detail-poster"><img id="detailPoster" src="" alt=""></div>
+      <div class="detail-info">
+        <div class="eyebrow"><span class="k-mark">K</span> DISPONÍVEL NA KAKFLIX</div>
+        <h1 id="detailTitle">Carregando...</h1>
+        <div class="detail-meta" id="detailMeta"></div>
+        <p class="detail-description" id="detailDescription"></p>
+        <div class="detail-buttons"><button class="btn btn-light" id="playButton">▶ Assistir agora</button><button class="btn btn-muted" id="saveButton">＋ Minha lista</button></div>
+        <p class="detail-note" id="detailNote">Áudio e legendas disponíveis conforme a versão do título.</p>
+      </div>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
